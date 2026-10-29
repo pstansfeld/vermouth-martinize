@@ -516,3 +516,600 @@
         C    CA    +N     O
  [ meta ]
   category protein
+
+[ CYST ]
+; cysteine-triacyl-pamitoyl-oleoyl-palmitoyl
+  [ atoms ]
+        N      NH1 -0.4700   1
+       HN        H  0.3100   1
+       CA      CT1  0.0700   1
+       HA      HB1  0.0900   1
+        C        C  0.5100   2
+        O        O -0.5100   2
+       CB      CT2 -0.1300   3
+      HB1      HA2  0.0900   3
+      HB2      HA2  0.0900   3
+       SG        S -0.1000   3
+       C1    CG321 -0.1300   3
+      H1A     HGA2  0.0900   3
+      H1B     HGA2  0.0900   3
+      CA1        C  0.5500   4
+      OA1        O -0.6000   4
+      CA2     CTL2 -0.0700   4
+      H2A     HAL2  0.0600   4
+      H2B     HAL2  0.0600   4
+      C11     CTL1  0.1700   5
+      H11     HAL1  0.0900   5
+      O11      OSL -0.4900   5
+      CX1       CL  0.9000   5
+      OX1      OBL -0.6300   5
+      CX2     CTL2 -0.2200   5
+      H2X     HAL2  0.0900   5
+      H2Y     HAL2  0.0900   5
+      C12     CTL2  0.0800   6
+     H12R     HAL2  0.0900   6
+     H12S     HAL2  0.0900   6
+      O12      OSL -0.4900   6
+      CD1       CL  0.9000   6
+      OD1      OBL -0.6300   6
+      CD2     CTL2 -0.2200   6
+      H2D     HAL2  0.0900   6
+      H2E     HAL2  0.0900   6
+      CA3     CTL2 -0.1800   7
+      H3A     HAL2  0.0900   7
+      H3B     HAL2  0.0900   7
+      CA4     CTL2 -0.1800   8
+      H4A     HAL2  0.0900   8
+      H4B     HAL2  0.0900   8
+      CA5     CTL2 -0.1800   9
+      H5A     HAL2  0.0900   9
+      H5B     HAL2  0.0900   9
+      CA6     CTL2 -0.1800  10
+      H6A     HAL2  0.0900  10
+      H6B     HAL2  0.0900  10
+      CA7     CTL2 -0.1800  11
+      H7A     HAL2  0.0900  11
+      H7B     HAL2  0.0900  11
+      CA8     CTL2 -0.1800  12
+      H8A     HAL2  0.0900  12
+      H8B     HAL2  0.0900  12
+      CA9     CTL2 -0.1800  13
+      H9A     HAL2  0.0900  13
+      H9B     HAL2  0.0900  13
+     CA10     CTL2 -0.1800  14
+     H10A     HAL2  0.0900  14
+     H10B     HAL2  0.0900  14
+     CA11     CTL2 -0.1800  15
+     H11A     HAL2  0.0900  15
+     H11B     HAL2  0.0900  15
+     CA12     CTL2 -0.1800  16
+     H12A     HAL2  0.0900  16
+     H12B     HAL2  0.0900  16
+     CA13     CTL2 -0.1800  17
+     H13A     HAL2  0.0900  17
+     H13B     HAL2  0.0900  17
+     CA14     CTL2 -0.1800  18
+     H14A     HAL2  0.0900  18
+     H14B     HAL2  0.0900  18
+     CA15     CTL2 -0.1800  19
+     H15A     HAL2  0.0900  19
+     H15B     HAL2  0.0900  19
+     CA16     CTL3 -0.2700  20
+     H16A     HAL3  0.0900  20
+     H16B     HAL3  0.0900  20
+     H16C     HAL3  0.0900  20
+      CD3     CTL2 -0.1800  21
+      H3D     HAL2  0.0900  21
+      H3E     HAL2  0.0900  21
+      CD4     CTL2 -0.1800  22
+      H4D     HAL2  0.0900  22
+      H4E     HAL2  0.0900  22
+      CD5     CTL2 -0.1800  23
+      H5D     HAL2  0.0900  23
+      H5E     HAL2  0.0900  23
+      CD6     CTL2 -0.1800  24
+      H6D     HAL2  0.0900  24
+      H6E     HAL2  0.0900  24
+      CD7     CTL2 -0.1800  25
+      H7D     HAL2  0.0900  25
+      H7E     HAL2  0.0900  25
+      CD8     CTL2 -0.1800  26
+      H8D     HAL2  0.0900  26
+      H8E     HAL2  0.0900  26
+      CD9     CTL2 -0.1800  27
+      H9D     HAL2  0.0900  27
+      H9E     HAL2  0.0900  27
+     CD10     CTL2 -0.1800  28
+     H10D     HAL2  0.0900  28
+     H10E     HAL2  0.0900  28
+     CD11     CTL2 -0.1800  29
+     H11D     HAL2  0.0900  29
+     H11E     HAL2  0.0900  29
+     CD12     CTL2 -0.1800  30
+     H12D     HAL2  0.0900  30
+     H12E     HAL2  0.0900  30
+     CD13     CTL2 -0.1800  31
+     H13D     HAL2  0.0900  31
+     H13E     HAL2  0.0900  31
+     CD14     CTL2 -0.1800  32
+     H14D     HAL2  0.0900  32
+     H14E     HAL2  0.0900  32
+     CD15     CTL2 -0.1800  33
+     H15D     HAL2  0.0900  33
+     H15E     HAL2  0.0900  33
+     CD16     CTL3 -0.2700  34
+     H16D     HAL3  0.0900  34
+     H16E     HAL3  0.0900  34
+     H16F     HAL3  0.0900  34
+      CX3     CTL2 -0.1800  35
+      H3X     HAL2  0.0900  35
+      H3Y     HAL2  0.0900  35
+      CX4     CTL2 -0.1800  36
+      H4X     HAL2  0.0900  36
+      H4Y     HAL2  0.0900  36
+      CX5     CTL2 -0.1800  37
+      H5X     HAL2  0.0900  37
+      H5Y     HAL2  0.0900  37
+      CX6     CTL2 -0.1800  38
+      H6X     HAL2  0.0900  38
+      H6Y     HAL2  0.0900  38
+      CX7     CTL2 -0.1800  39
+      H7X     HAL2  0.0900  39
+      H7Y     HAL2  0.0900  39
+      CX8     CTL2 -0.1800  40
+      H8X     HAL2  0.0900  40
+      H8Y     HAL2  0.0900  40
+      CX9     CEL1 -0.1500  41
+      H9X     HEL1  0.1500  41
+     CX10     CEL1 -0.1500  42
+     H10X     HEL1  0.1500  42
+     CX11     CTL2 -0.1800  43
+     H11X     HAL2  0.0900  43
+     H11Y     HAL2  0.0900  43
+     CX12     CTL2 -0.1800  44
+     H12X     HAL2  0.0900  44
+     H12Y     HAL2  0.0900  44
+     CX13     CTL2 -0.1800  45
+     H13X     HAL2  0.0900  45
+     H13Y     HAL2  0.0900  45
+     CX14     CTL2 -0.1800  46
+     H14X     HAL2  0.0900  46
+     H14Y     HAL2  0.0900  46
+     CX15     CTL2 -0.1800  47
+     H15X     HAL2  0.0900  47
+     H15Y     HAL2  0.0900  47
+     CX16     CTL2 -0.1800  48
+     H16X     HAL2  0.0900  48
+     H16Y     HAL2  0.0900  48
+     CX17     CTL2 -0.1800  49
+     H17X     HAL2  0.0900  49
+     H17Y     HAL2  0.0900  49
+     CX18     CTL3 -0.2700  50
+     H18X     HAL3  0.0900  50
+     H18Y     HAL3  0.0900  50
+     H18Z     HAL3  0.0900  50
+  [ bonds ]
+       CB    CA
+       SG    CB
+        N    HN
+        N    CA
+        C    CA
+        C    +N
+       CA    HA
+       CB   HB1
+        O     C
+       CB   HB2
+       SG    C1
+       C1   C11
+       C1   H1A
+       C1   H1B
+      C11   C12
+      C11   H11
+      C11   O11
+      C12   O12
+      C12  H12R
+      C12  H12S
+      O12   CD1
+      O11   CX1
+        N   CA1
+      CA1   OA1
+      CA1   CA2
+      CA2   H2A
+      CA2   H2B
+      CA2   CA3
+      CA3   H3A
+      CA3   H3B
+      CA3   CA4
+      CA4   H4A
+      CA4   H4B
+      CA4   CA5
+      CA5   H5A
+      CA5   H5B
+      CA5   CA6
+      CA6   H6A
+      CA6   H6B
+      CA6   CA7
+      CA7   H7A
+      CA7   H7B
+      CA7   CA8
+      CA8   H8A
+      CA8   H8B
+      CA8   CA9
+      CA9   H9A
+      CA9   H9B
+      CA9  CA10
+     CA10  H10A
+     CA10  H10B
+     CA10  CA11
+     CA11  H11A
+     CA11  H11B
+     CA11  CA12
+     CA12  H12A
+     CA12  H12B
+     CA12  CA13
+     CA13  H13A
+     CA13  H13B
+     CA13  CA14
+     CA14  H14A
+     CA14  H14B
+     CA14  CA15
+     CA15  H15A
+     CA15  H15B
+     CA15  CA16
+     CA16  H16A
+     CA16  H16B
+     CA16  H16C
+      CD1   OD1
+      CD1   CD2
+      CD2   H2D
+      CD2   H2E
+      CD2   CD3
+      CD3   H3D
+      CD3   H3E
+      CD3   CD4
+      CD4   H4D
+      CD4   H4E
+      CD4   CD5
+      CD5   H5D
+      CD5   H5E
+      CD5   CD6
+      CD6   H6D
+      CD6   H6E
+      CD6   CD7
+      CD7   H7D
+      CD7   H7E
+      CD7   CD8
+      CD8   H8D
+      CD8   H8E
+      CD8   CD9
+      CD9   H9D
+      CD9   H9E
+      CD9  CD10
+     CD10  H10D
+     CD10  H10E
+     CD10  CD11
+     CD11  H11D
+     CD11  H11E
+     CD11  CD12
+     CD12  H12D
+     CD12  H12E
+     CD12  CD13
+     CD13  H13D
+     CD13  H13E
+     CD13  CD14
+     CD14  H14D
+     CD14  H14E
+     CD14  CD15
+     CD15  H15D
+     CD15  H15E
+     CD15  CD16
+     CD16  H16D
+     CD16  H16E
+     CD16  H16F
+      CX1   OX1
+      CX1   CX2
+      CX2   H2X
+      CX2   H2Y
+      CX2   CX3
+      CX3   H3X
+      CX3   H3Y
+      CX3   CX4
+      CX4   H4X
+      CX4   H4Y
+      CX4   CX5
+      CX5   H5X
+      CX5   H5Y
+      CX5   CX6
+      CX6   H6X
+      CX6   H6Y
+      CX6   CX7
+      CX7   H7X
+      CX7   H7Y
+      CX7   CX8
+      CX8   H8X
+      CX8   H8Y
+      CX8   CX9
+      CX9   H9X
+      CX9  CX10
+     CX10  H10X
+     CX10  CX11
+     CX11  H11X
+     CX11  H11Y
+     CX11  CX12
+     CX12  H12X
+     CX12  H12Y
+     CX12  CX13
+     CX13  H13X
+     CX13  H13Y
+     CX13  CX14
+     CX14  H14X
+     CX14  H14Y
+     CX14  CX15
+     CX15  H15X
+     CX15  H15Y
+     CX15  CX16
+     CX16  H16X
+     CX16  H16Y
+     CX16  CX17
+     CX17  H17X
+     CX17  H17Y
+     CX17  CX18
+     CX18  H18X
+     CX18  H18Y
+     CX18  H18Z
+  [ impropers ]
+      CA1   OA1     N   CA2
+        N   CA1    CA    HN
+        C    CA    +N     O
+      CD1   O12   CD2   OD1
+      CX1   O11   CX2   OX1
+
+[ CYSD ]
+; cysteine-diacyl-palmitoyl-oleoyl
+  [ atoms ]
+        N      NH1 -0.4700   1
+       HN        H  0.3100   1
+       CA      CT1  0.0700   1
+       HA      HB1  0.0900   1
+        C        C  0.5100   2
+        O        O -0.5100   2
+       CB      CT2 -0.1300   3
+      HB1      HA2  0.0900   3
+      HB2      HA2  0.0900   3
+       SG        S -0.1000   3
+       C1    CG321 -0.1300   3
+      H1A     HGA2  0.0900   3
+      H1B     HGA2  0.0900   3
+      C11     CTL1  0.1700   5
+      H11     HAL1  0.0900   5
+      O11      OSL -0.4900   5
+      CX1       CL  0.9000   5
+      OX1      OBL -0.6300   5
+      CX2     CTL2 -0.2200   5
+      H2X     HAL2  0.0900   5
+      H2Y     HAL2  0.0900   5
+      C12     CTL2  0.0800   6
+     H12R     HAL2  0.0900   6
+     H12S     HAL2  0.0900   6
+      O12      OSL -0.4900   6
+      CD1       CL  0.9000   6
+      OD1      OBL -0.6300   6
+      CD2     CTL2 -0.2200   6
+      H2D     HAL2  0.0900   6
+      H2E     HAL2  0.0900   6
+      CD3     CTL2 -0.1800  21
+      H3D     HAL2  0.0900  21
+      H3E     HAL2  0.0900  21
+      CD4     CTL2 -0.1800  22
+      H4D     HAL2  0.0900  22
+      H4E     HAL2  0.0900  22
+      CD5     CTL2 -0.1800  23
+      H5D     HAL2  0.0900  23
+      H5E     HAL2  0.0900  23
+      CD6     CTL2 -0.1800  24
+      H6D     HAL2  0.0900  24
+      H6E     HAL2  0.0900  24
+      CD7     CTL2 -0.1800  25
+      H7D     HAL2  0.0900  25
+      H7E     HAL2  0.0900  25
+      CD8     CTL2 -0.1800  26
+      H8D     HAL2  0.0900  26
+      H8E     HAL2  0.0900  26
+      CD9     CTL2 -0.1800  27
+      H9D     HAL2  0.0900  27
+      H9E     HAL2  0.0900  27
+     CD10     CTL2 -0.1800  28
+     H10D     HAL2  0.0900  28
+     H10E     HAL2  0.0900  28
+     CD11     CTL2 -0.1800  29
+     H11D     HAL2  0.0900  29
+     H11E     HAL2  0.0900  29
+     CD12     CTL2 -0.1800  30
+     H12D     HAL2  0.0900  30
+     H12E     HAL2  0.0900  30
+     CD13     CTL2 -0.1800  31
+     H13D     HAL2  0.0900  31
+     H13E     HAL2  0.0900  31
+     CD14     CTL2 -0.1800  32
+     H14D     HAL2  0.0900  32
+     H14E     HAL2  0.0900  32
+     CD15     CTL2 -0.1800  33
+     H15D     HAL2  0.0900  33
+     H15E     HAL2  0.0900  33
+     CD16     CTL3 -0.2700  34
+     H16D     HAL3  0.0900  34
+     H16E     HAL3  0.0900  34
+     H16F     HAL3  0.0900  34
+      CX3     CTL2 -0.1800  35
+      H3X     HAL2  0.0900  35
+      H3Y     HAL2  0.0900  35
+      CX4     CTL2 -0.1800  36
+      H4X     HAL2  0.0900  36
+      H4Y     HAL2  0.0900  36
+      CX5     CTL2 -0.1800  37
+      H5X     HAL2  0.0900  37
+      H5Y     HAL2  0.0900  37
+      CX6     CTL2 -0.1800  38
+      H6X     HAL2  0.0900  38
+      H6Y     HAL2  0.0900  38
+      CX7     CTL2 -0.1800  39
+      H7X     HAL2  0.0900  39
+      H7Y     HAL2  0.0900  39
+      CX8     CTL2 -0.1800  40
+      H8X     HAL2  0.0900  40
+      H8Y     HAL2  0.0900  40
+      CX9     CEL1 -0.1500  41
+      H9X     HEL1  0.1500  41
+     CX10     CEL1 -0.1500  42
+     H10X     HEL1  0.1500  42
+     CX11     CTL2 -0.1800  43
+     H11X     HAL2  0.0900  43
+     H11Y     HAL2  0.0900  43
+     CX12     CTL2 -0.1800  44
+     H12X     HAL2  0.0900  44
+     H12Y     HAL2  0.0900  44
+     CX13     CTL2 -0.1800  45
+     H13X     HAL2  0.0900  45
+     H13Y     HAL2  0.0900  45
+     CX14     CTL2 -0.1800  46
+     H14X     HAL2  0.0900  46
+     H14Y     HAL2  0.0900  46
+     CX15     CTL2 -0.1800  47
+     H15X     HAL2  0.0900  47
+     H15Y     HAL2  0.0900  47
+     CX16     CTL2 -0.1800  48
+     H16X     HAL2  0.0900  48
+     H16Y     HAL2  0.0900  48
+     CX17     CTL2 -0.1800  49
+     H17X     HAL2  0.0900  49
+     H17Y     HAL2  0.0900  49
+     CX18     CTL3 -0.2700  50
+     H18X     HAL3  0.0900  50
+     H18Y     HAL3  0.0900  50
+     H18Z     HAL3  0.0900  50
+  [ bonds ]
+       CB    CA
+       SG    CB
+        N    HN
+        N    CA
+        C    CA
+        C    +N
+       CA    HA
+       CB   HB1
+        O     C
+       CB   HB2
+       SG    C1
+       C1   C11
+       C1   H1A
+       C1   H1B
+      C11   C12
+      C11   H11
+      C11   O11
+      C12   O12
+      C12  H12R
+      C12  H12S
+      O12   CD1
+      O11   CX1
+      CD1   OD1
+      CD1   CD2
+      CD2   H2D
+      CD2   H2E
+      CD2   CD3
+      CD3   H3D
+      CD3   H3E
+      CD3   CD4
+      CD4   H4D
+      CD4   H4E
+      CD4   CD5
+      CD5   H5D
+      CD5   H5E
+      CD5   CD6
+      CD6   H6D
+      CD6   H6E
+      CD6   CD7
+      CD7   H7D
+      CD7   H7E
+      CD7   CD8
+      CD8   H8D
+      CD8   H8E
+      CD8   CD9
+      CD9   H9D
+      CD9   H9E
+      CD9  CD10
+     CD10  H10D
+     CD10  H10E
+     CD10  CD11
+     CD11  H11D
+     CD11  H11E
+     CD11  CD12
+     CD12  H12D
+     CD12  H12E
+     CD12  CD13
+     CD13  H13D
+     CD13  H13E
+     CD13  CD14
+     CD14  H14D
+     CD14  H14E
+     CD14  CD15
+     CD15  H15D
+     CD15  H15E
+     CD15  CD16
+     CD16  H16D
+     CD16  H16E
+     CD16  H16F
+      CX1   OX1
+      CX1   CX2
+      CX2   H2X
+      CX2   H2Y
+      CX2   CX3
+      CX3   H3X
+      CX3   H3Y
+      CX3   CX4
+      CX4   H4X
+      CX4   H4Y
+      CX4   CX5
+      CX5   H5X
+      CX5   H5Y
+      CX5   CX6
+      CX6   H6X
+      CX6   H6Y
+      CX6   CX7
+      CX7   H7X
+      CX7   H7Y
+      CX7   CX8
+      CX8   H8X
+      CX8   H8Y
+      CX8   CX9
+      CX9   H9X
+      CX9  CX10
+     CX10  H10X
+     CX10  CX11
+     CX11  H11X
+     CX11  H11Y
+     CX11  CX12
+     CX12  H12X
+     CX12  H12Y
+     CX12  CX13
+     CX13  H13X
+     CX13  H13Y
+     CX13  CX14
+     CX14  H14X
+     CX14  H14Y
+     CX14  CX15
+     CX15  H15X
+     CX15  H15Y
+     CX15  CX16
+     CX16  H16X
+     CX16  H16Y
+     CX16  CX17
+     CX17  H17X
+     CX17  H17Y
+     CX17  CX18
+     CX18  H18X
+     CX18  H18Y
+     CX18  H18Z
+  [ impropers ]
+;        N    -C    CA    HN
+        C    CA    +N     O
+      CD1   O12   CD2   OD1
+      CX1   O11   CX2   OX1
