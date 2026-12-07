@@ -74,6 +74,53 @@ def _sort_interaction(atoms, name):
     else: return (min(atoms), tuple(atoms))
 
 
+def _format_virtual_sitesn(atoms, parameters):
+    """
+    Format the fields of a ``[ virtual_sitesn ]`` line.
+
+    For COG and COM sites (funct 1 and 2), the line is
+    ``site funct atom1 atom2 ...``. For COW sites (funct 3), every
+    constructing atom is followed by its weight:
+    ``site funct atom1 weight1 atom2 weight2 ...``.
+
+    Parameters
+    ----------
+    atoms: list[str]
+        The formatted atom indices; the first one is the virtual site.
+    parameters: list
+        The interaction parameters; the first one is the function type.
+
+    Returns
+    -------
+    list[str]
+        The fields to join to form the line.
+
+    Raises
+    ------
+    ValueError
+        The parameters are empty, so there is no function type, or a COW
+        site does not have exactly one weight per constructing atom.
+    """
+    if not parameters:
+        raise ValueError('A virtual_sitesn needs a function type, '
+                         'but no parameters were given.')
+    parameters = [str(x) for x in parameters]
+    site, *constructing = atoms
+    if parameters[0] == '3':
+        weights = parameters[1:]
+        if len(weights) != len(constructing):
+            raise ValueError(
+                'A virtual_sitesn with function type 3 needs one weight per '
+                'constructing atom; got {} weights for {} atoms.'
+                .format(len(weights), len(constructing))
+            )
+        to_join = [site, parameters[0]]
+        for atom, weight in zip(constructing, weights):
+            to_join.extend([atom, weight])
+        return to_join
+    return [site] + parameters + constructing
+
+
 def write_molecule_itp(molecule, outfile, header=(), moltype=None,
                        post_section_lines=None, pre_section_lines=None):
     """
@@ -81,7 +128,10 @@ def write_molecule_itp(molecule, outfile, header=(), moltype=None,
 
     The molecule must have a `nrexcl` attribute. Each atom in the molecule must
     have at least the following keys: `atype`, `resid`, `resname`, `atomname`,
-    and `charge_group`. Atoms can also have a `charge` and a `mass` key.
+    and `charge_group`. Atoms can also have a `charge` and a `mass` key; an
+    atom with a `mass` but no `charge` is assigned a charge of zero, because
+    the columns of the ITP file are positional and GROMACS would otherwise
+    read the mass as the charge.
 
     If the `moltype` argument is not provided, then the molecule must have a
     "moltype" meta attribute.
@@ -128,8 +178,9 @@ def write_molecule_itp(molecule, outfile, header=(), moltype=None,
     _attr_has_not_none_attr(molecule, 'nrexcl')
 
     # Make sure the molecule contains the information required to write the
-    # [atoms] section. The charge and mass can be ommited, if so gromacs take
-    # them from the [atomtypes] section of the ITP file.
+    # [atoms] section. The charge and mass can be omitted, if so gromacs takes
+    # them from the [atomtypes] section of the ITP file. However, a mass can
+    # only be given together with a charge (see below).
     atoms_with_issues = defaultdict(list)
     for attribute in ('atype', 'resid', 'resname', 'atomname',
                       'charge_group'):
@@ -197,9 +248,10 @@ def write_molecule_itp(molecule, outfile, header=(), moltype=None,
         atom = molecule.nodes[original_idx]
         correspondence[original_idx] = idx
         new_atom = copy.copy(atom)
-        # The charge and the mass can be blank and read from the [atomtypes]
-        # section of the ITP file.
-        new_atom['charge'] = new_atom.get('charge', '')
+        # A charge can be blank and read from the [atomtypes] section of the
+        # ITP file when no mass is provided. A mass without a charge needs an
+        # explicit zero charge because GROMACS columns are positional.
+        new_atom['charge'] = new_atom.get('charge', 0 if 'mass' in new_atom else '')
         new_atom['mass'] = new_atom.get('mass', '')
 
         outfile.write('{idx:>{max_length[idx]}} '
@@ -256,7 +308,7 @@ def write_molecule_itp(molecule, outfile, header=(), moltype=None,
                 if 'comment' in interaction.meta:
                     comment = ' ; ' + interaction.meta['comment']
                 if name == 'virtual_sitesn':
-                    to_join = [atoms[0], parameters] + atoms[1:]
+                    to_join = _format_virtual_sitesn(atoms, interaction.parameters)
                 else:
                     to_join = atoms + [parameters]
                 outfile.write(' '.join(to_join) + comment + '\n')
